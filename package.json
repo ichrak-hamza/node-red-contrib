@@ -1,0 +1,28 @@
+{
+  "name": "node-red-contrib-ichrak",
+  "version": "1.0.0",
+  "description": "Converts msg.payload to lowercase",
+  "keywords": [
+    "node-red"
+  ],
+  "homepage": "https://github.com/ichrak-hamza/node-red-contrib-ichrak#readme",
+  "bugs": {
+    "url": "https://github.com/ichrak-hamza/node-red-contrib-ichrak/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ichrak-hamza/node-red-contrib-ichrak.git"
+  },
+  "license": "ISC",
+  "author": "ichrak",
+  "type": "commonjs",
+  "main": "node.js",
+  "node-red": {
+    "nodes": {
+      "ichrak": "node.js"
+    }
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
