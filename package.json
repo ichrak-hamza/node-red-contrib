@@ -1,17 +1,17 @@
 {
   "name": "node-red-contrib-ichrak",
   "version": "1.0.0",
-  "description": "Converts msg.payload to lowercase",
+  "description": "Exercise node that returns a constant string (Ichrak)",
   "keywords": [
     "node-red"
   ],
-  "homepage": "https://github.com/ichrak-hamza/node-red-contrib-ichrak#readme",
+  "homepage": "https://github.com/ichrak-hamza/node-red-contrib#readme",
   "bugs": {
-    "url": "https://github.com/ichrak-hamza/node-red-contrib-ichrak/issues"
+    "url": "https://github.com/ichrak-hamza/node-red-contrib/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ichrak-hamza/node-red-contrib-ichrak.git"
+    "url": "git+https://github.com/ichrak-hamza/node-red-contrib.git"
   },
   "license": "ISC",
   "author": "ichrak",
